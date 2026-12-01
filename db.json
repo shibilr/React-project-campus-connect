@@ -1,0 +1,169 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "studentName": "Arun Kumar",
+      "registerNo": "BCA001",
+      "email": "arun@gmail.com",
+      "phone": "454855547",
+      "department": "BCA",
+      "semester": "6",
+      "password": "arun123",
+      "profileImage": null
+    },
+    {
+      "studentName": "amal",
+      "registerNo": "123456789",
+      "email": "amal123@gmail.com",
+      "phone": "987654321",
+      "department": "BBA",
+      "semester": "3",
+      "password": "amal123",
+      "id": "X25EDkEbAUQ"
+    },
+    {
+      "studentName": "deepak",
+      "registerNo": "99999999",
+      "email": "deepak@gmail.com",
+      "phone": "123456789123",
+      "department": "BCA",
+      "semester": "6",
+      "password": "deepak123",
+      "id": "CmBoWSRXz8M"
+    }
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "name": "Web Development",
+      "code": "BCA301",
+      "semester": "5",
+      "instructor": "John Mathew"
+    },
+    {
+      "id": "2",
+      "name": "Database Management System",
+      "code": "BCA302",
+      "semester": "5",
+      "instructor": "Anil Kumar"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "1",
+      "title": "React Project",
+      "subject": "Web Development",
+      "dueDate": "2026-12-10",
+      "status": "Completed"
+    },
+    {
+      "id": "2",
+      "title": "SQL Queries",
+      "subject": "Database Management",
+      "dueDate": "2026-12-15",
+      "status": "In Progress"
+    }
+  ],
+  "events": [
+    {
+      "id": "1",
+      "title": "College Arts Fest",
+      "date": "2026-12-15",
+      "location": "College Auditorium",
+      "category": "Cultural"
+    },
+    {
+      "id": "2",
+      "title": "Sports day",
+      "date": "2026-12-24",
+      "location": "College Ground",
+      "category": "sports"
+    },
+    {
+      "id": "3",
+      "title": "Technical Workshop",
+      "date": "2026-12-20",
+      "location": "Computer Lab",
+      "category": "Technical"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "1",
+      "title": "Semester Examination",
+      "description": "Examination timetable will be published soon.",
+      "category": "Academic",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "2",
+      "title": "College Arts Festival",
+      "description": "All students are invited to participate in the upcoming college arts festival.",
+      "category": "Events",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "3",
+      "title": "Library Notification",
+      "description": "The college library will remain open until 6 PM during examination preparation days.",
+      "category": "General",
+      "date": "2026-12-12"
+    }
+  ],
+  "posts": [
+    {
+      "studentId": "1",
+      "studentName": "Arun Kumar",
+      "profileImage": null,
+      "content": "We have highly educated professionals to teach.",
+      "createdAt": "2026-12-01T06:43:14.336Z",
+      "id": "_32QVNL_-bs"
+    }
+  ],
+  "messages": [
+    {
+      "name": "arun",
+      "email": "arun@gmail.com",
+      "subject": "data science",
+      "message": "i have some doubt in the topic deep learning",
+      "createdAt": "2026-11-29T14:50:31.916Z",
+      "id": "-OVqGpkC0kU"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "1",
+      "title": "Assignment Submission Reminder",
+      "message": "Please submit your React assignment before the due date.",
+      "type": "Academic",
+      "studentId": "all",
+      "createdAt": "2026-12-01T09:00:00.000Z",
+      "readBy": [
+        "1"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "College Arts Fest",
+      "message": "The college arts festival will be conducted on December 15.",
+      "type": "Event",
+      "studentId": "all",
+      "createdAt": "2026-12-02T10:00:00.000Z",
+      "readBy": [
+        "1"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Examination Timetable",
+      "message": "The semester examination timetable has been published.",
+      "type": "Important",
+      "studentId": "all",
+      "createdAt": "2026-12-03T08:30:00.000Z",
+      "readBy": [
+        "1"
+      ]
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
